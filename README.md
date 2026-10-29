@@ -1,5 +1,7 @@
 # Clip
 
+https://github.com/m38d1/clip
+
 A tiny menu bar clipboard manager for macOS, text-only, in the spirit of [Maccy](https://maccy.app) — built with plain Swift + AppKit/SwiftUI, no Xcode project, no dependencies.
 
 ## Features
